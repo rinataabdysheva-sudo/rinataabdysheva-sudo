@@ -33,29 +33,24 @@ Retail Sales & Business Performance Analysis
 
 Personal learning project using Power BI and retail data from 2016–2024:
 
-Sales and profitability analysis
+- Sales and profitability analysis
 
-Inventory and stock turnover analysis
+- Inventory and stock turnover analysis
 
-Operational expenses analysis
+- Operational expenses analysis
 
-Data transformation using Power Query
+- Data transformation using Power Query
 
-Data modeling and DAX calculations
+- Data modeling and DAX calculations
 
 
 View Retail Analytics Project
 
 
 Professional Background
-Airline and hotel sales & marketing
-Key Account Management
-Business Development
-Travel Tech and IT projects
-Collaboration with product, development, and implementation teams
+- Airline and hotel sales & marketing
+- Key Account Management
+- Business Development
+- Travel Tech and IT projects
+- Collaboration with product, development, and implementation teams
 
-Currently Learning
-SQL
-Advanced Power BI
-DAX
-Data Analytics
