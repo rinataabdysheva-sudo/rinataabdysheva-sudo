@@ -44,7 +44,7 @@ Personal learning project using Power BI and retail data from 2016–2024:
 - Data modeling and DAX calculations
 
 
-View Retail Analytics Project
+[View Retail Analytics Project](https://github.com/rinataabdysheva-sudo/retail-sales-and-business-performance)
 
 
 Professional Background
