@@ -9,11 +9,17 @@ With 20 years of experience in airline and hotel sales and marketing, and additi
 Currently, I am developing my technical skills in data analytics through hands-on projects and practical exercises.
 
 Skills & Tools
+
 Power BI: dashboard analysis and development, data visualization
+
 Power Query: data cleaning and transformation
+
 DAX: basic measures and calculations
+
 SQL: currently learning and practicing
+
 Excel: data analysis, formulas, filters
+
 Business: sales analysis, KPI monitoring, business performance
 
 
