@@ -1,16 +1,63 @@
-## Hi there 👋
+Hi! I'm a Junior Data Analyst
 
-<!--
-**rinataabdysheva-sudo/rinataabdysheva-sudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Business Analysis | Aviation | Travel Tech
 
-Here are some ideas to get you started:
+I am transitioning into Data Analytics, combining my business background in aviation and Travel Tech with practical skills in data analysis and business intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+With 20 years of experience in airline and hotel sales and marketing, and additional experience in Travel Tech, I understand business processes, customer needs, sales performance, and operational challenges.
+
+Currently, I am developing my technical skills in data analytics through hands-on projects and practical exercises.
+
+Skills & Tools
+
+Power BI: dashboard analysis and development, data visualization
+
+Power Query: data cleaning and transformation
+
+DAX: basic measures and calculations
+
+SQL: currently learning and practicing
+
+Excel: data analysis, formulas, filters
+
+Business: sales analysis, KPI monitoring, business performance
+
+Featured Project
+
+Retail Sales & Business Performance Analysis
+
+Personal learning project using Power BI and retail data from 2016–2024.
+
+Sales and profitability analysis
+
+Inventory and stock turnover analysis
+
+Operational expenses analysis
+
+Data transformation using Power Query
+
+Data modeling and DAX calculations
+
+View Retail Analytics Project
+
+Professional Background
+
+Airline and hotel sales & marketing
+
+Key Account Management
+
+Business Development
+
+Travel Tech and IT projects
+
+Collaboration with product, development, and implementation teams
+
+Currently Learning
+
+SQL
+
+Advanced Power BI
+
+DAX
+
+Data Analytics
